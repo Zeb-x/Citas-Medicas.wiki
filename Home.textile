@@ -2,5 +2,5 @@ Funcionamiento del programa:
 
 "Citas-Medicas" es un código cuyo propósito es agendar citas médicas y almacenar la información en formato csv para su futura visualización.
 Para poder hacer uso de este programa, primero se deberá introducir el ususario “Admin” y la contraseña “1589”, después se deberá seleccionar del menú ya sea la opción 1: "Dar de alta a médico" o 2: "Dar de alta a paciente" ya que si no existen datos en ambas, no será posible generar la cita. Seguido de eso, puede procederse a generar la cita. Todos los datos de entrada tales como médico, paciente y cita, se almacenan automaticamente cada uno de ellos en sus respectivos archivos csv para que después puedan ser leidos desde allí.
+![DiagramaDeFlujoCitas-Medicas](https://github.com/user-attachments/assets/724706cb-34be-473b-854d-238ee3731ad9)
 
-[DiagramaDeFlujoCitas-Medicas.pdf](https://github.com/user-attachments/files/20602211/DiagramaDeFlujoCitas-Medicas.pdf)
